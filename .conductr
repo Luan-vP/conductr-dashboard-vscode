@@ -1,0 +1,17 @@
+# Project config for conductr-dashboard-vscode — written by conductr setup.
+
+project_tag = "conductr-dashboard-vscode"
+repo        = "Luan-vP/conductr-dashboard-vscode"
+
+[band]
+agents         = ["claude"]
+human_assignee = "Luan-vP"
+
+[cadence]
+# orchestrate: offset 25,55 to avoid contention with the other 6 conductr-cron repos.
+orchestrate = "25,55 * * * *"
+
+[local]
+provider = "ollama"
+
+[tempo]
